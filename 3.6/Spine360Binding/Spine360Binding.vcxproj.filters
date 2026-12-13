@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\..\..\..\LibPaths.props" Label="OffRenderLibPaths" />
+  <ItemGroup>
+    <Filter Include="Header">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="SrcC">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Spine">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Animation.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\AnimationState.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\AnimationStateData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Array.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Atlas.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\AtlasAttachmentLoader.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Attachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\AttachmentLoader.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Bone.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\BoneData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\BoundingBoxAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\ClippingAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Color.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Event.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\EventData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\extension.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\IkConstraint.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\IkConstraintData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Json.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\MeshAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\PathAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\PathConstraint.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\PathConstraintData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\PointAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\RegionAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Skeleton.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SkeletonBinary.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SkeletonBounds.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SkeletonClipping.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SkeletonData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SkeletonJson.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Skin.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Slot.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\SlotData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\TransformConstraint.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\TransformConstraintData.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Triangulator.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\VertexAttachment.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\VertexEffect.c">
+      <Filter>Spine</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\CustomSkeleton.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\CustomSpineReader.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\GLArray.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\AssemblyBinding.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\Chunk.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\CustomAnimationState.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Original\SpineExtension.cpp">
+      <Filter>SrcC</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\Json.h">
+      <Filter>Spine</Filter>
+    </ClInclude>
+    <ClInclude Include="$(LibRoot)Spine\3.6\sdk\spine-c\src\spine\kvec.h">
+      <Filter>Spine</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Original\Chunk.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Original\CustomAnimationState.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Original\CustomSkeleton.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Original\CustomSpineReader.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Original\GLArray.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

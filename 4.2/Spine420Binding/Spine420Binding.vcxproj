@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\..\..\..\LibPaths.props" Label="OffRenderLibPaths" />
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Animation.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\AnimationState.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\AnimationStateData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Atlas.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\AtlasAttachmentLoader.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Attachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\AttachmentLoader.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\AttachmentTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Bone.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\BoneData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\BoundingBoxAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\ClippingAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\ColorTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\ConstraintData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\CurveTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\DeformTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\DrawOrderTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Event.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\EventData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\EventTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Extension.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\IkConstraint.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\IkConstraintData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\IkConstraintTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\InheritTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Json.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\LinkedMesh.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Log.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\MathUtil.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\MeshAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathConstraint.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathConstraintData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathConstraintMixTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathConstraintPositionTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PathConstraintSpacingTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PhysicsConstraint.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PhysicsConstraintData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PhysicsConstraintTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\PointAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\RegionAttachment.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\RotateTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\RTTI.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\ScaleTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Sequence.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SequenceTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\ShearTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Skeleton.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonBinary.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonBounds.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonClipping.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonJson.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SkeletonRenderer.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Skin.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Slot.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SlotData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\SpineObject.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\TextureLoader.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Timeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\TransformConstraint.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\TransformConstraintData.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\TransformConstraintTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\TranslateTimeline.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Triangulator.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\Updatable.cpp" />
+    <ClCompile Include="$(LibRoot)Spine\4.2\sdk\src\spine\VertexAttachment.cpp" />
+    <ClCompile Include="AssemblyBinding.cpp" />
+    <ClCompile Include="Chunk.cpp" />
+    <ClCompile Include="CustomAddition.cpp" />
+    <ClCompile Include="CustomAnimationState.cpp" />
+    <ClCompile Include="CustomSkeleton.cpp" />
+    <ClCompile Include="CustomSpineReader.cpp" />
+    <ClCompile Include="DefautlTextureLoader.cpp" />
+    <ClCompile Include="GLArray.cpp" />
+    <ClCompile Include="SpineExtension.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Chunk.h" />
+    <ClInclude Include="CustomAnimationState.h" />
+    <ClInclude Include="CustomSkeleton.h" />
+    <ClInclude Include="CustomSpineReader.h" />
+    <ClInclude Include="DefaultTextureLoader.h" />
+    <ClInclude Include="GLArray.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{34548001-5ba3-4f7e-8e1f-97c20823274b}</ProjectGuid>
+    <RootNamespace>Spine420Binding</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetName>Spine420</TargetName>
+    <TargetExt>.pyd</TargetExt>
+    <IncludePath>$(LibRoot)ThirdParty\pybind11\include;$(LibRoot)Spine\4.2\sdk\include;$(PythonRoot)\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(PythonRoot)\libs;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;SPINE420BINDING_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;SPINE420BINDING_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;SPINE420BINDING_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;SPINE420BINDING_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>python3.lib;python313.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

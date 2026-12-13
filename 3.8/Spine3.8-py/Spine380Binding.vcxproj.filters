@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\..\..\LibPaths.props" Label="OffRenderLibPaths" />
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="header">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="SpineSrc">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="CustomSrc">
+      <UniqueIdentifier>{2720d3e9-2e1c-471c-b87b-a1e41fc9697c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DefautlTextureLoader.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Animation.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\AnimationState.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\AnimationStateData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Atlas.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\AtlasAttachmentLoader.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Attachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\AttachmentLoader.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\AttachmentTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Bone.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\BoneData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\BoundingBoxAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\ClippingAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\ColorTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\ConstraintData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\CurveTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\DeformTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\DrawOrderTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Event.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\EventData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\EventTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Extension.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\IkConstraint.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\IkConstraintData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\IkConstraintTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Json.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\LinkedMesh.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\MathUtil.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\MeshAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathConstraint.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathConstraintData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathConstraintMixTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathConstraintPositionTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PathConstraintSpacingTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\PointAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\RegionAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\RotateTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\RTTI.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\ScaleTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\ShearTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Skeleton.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SkeletonBinary.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SkeletonBounds.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SkeletonClipping.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SkeletonData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SkeletonJson.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Skin.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Slot.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SlotData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\SpineObject.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TextureLoader.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Timeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TransformConstraint.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TransformConstraintData.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TransformConstraintTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TranslateTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Triangulator.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\TwoColorTimeline.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\Updatable.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\VertexAttachment.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="$(LibRoot)Spine\3.8\sdk\spine-cpp\spine-cpp\src\spine\VertexEffect.cpp">
+      <Filter>SpineSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="GLArray.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="Chunk.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="SpineExtension.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomAddition.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomSpineReader.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomSkeleton.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomAnimationState.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+    <ClCompile Include="AssemblyBinding.cpp">
+      <Filter>CustomSrc</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="DefaultTextureLoader.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomSkeleton.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomAnimationState.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomSpineReader.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="GLArray.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="Chunk.h">
+      <Filter>header</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
