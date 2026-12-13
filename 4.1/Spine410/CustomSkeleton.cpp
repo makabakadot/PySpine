@@ -16,31 +16,6 @@
 //#define Debug
 std::array<unsigned short, 6> CustomSkeleton::QUAD_TRIANGLES ={ 0, 1, 2, 2, 3, 0 };
 
-static void AppendBlendRanges(std::vector<int>& out, DataChunk* chunks, int count)
-{
-	int cursor = 0;
-	for (int i = 0; i < count; i++)
-	{
-		DataChunk* data = chunks + i;
-		int n = 0;
-		if (data->type == Region) n = 6;
-		else if (data->type == Mesh) n = (int)((MeshAttachment*)data->attachmentPtr)->getTriangles().size();
-		else continue;
-		if (n <= 0) continue;
-		int blend = (int)(((Slot*)data->SlotPtr)->getData().getBlendMode());
-		if (!out.empty() && out[out.size() - 1] == blend)
-			out[out.size() - 2] += n;
-		else
-		{
-			out.push_back(cursor);
-			out.push_back(n);
-			out.push_back(blend);
-		}
-		cursor += n;
-	}
-}
-
-
 CustomSkeleton::CustomSkeleton(SkeletonData* skeletonData):Skeleton(skeletonData)
 {
 	auto data = getData();
@@ -80,85 +55,11 @@ void CustomSkeleton::Update(float delta)
 	
 }
 
-void CustomSkeleton::ComputeMeshVertices(Slot* slot, MeshAttachment* ma, Vector<float>& v, bool pma)
-{
-	int numVertices = ma->getWorldVerticesLength() / 2;
-	if (v.size() < ma->getWorldVerticesLength())
-	{
-		v.clear();
-		v.setSize(ma->getWorldVerticesLength(), 0);
-	}
-	ma->computeWorldVertices(*slot, 0, ma->getWorldVerticesLength(), v, 0, 8);
-	float* vertices = v.buffer();
-
-	auto alpha = this->getA() * slot->getA() * ma->getA();
-	float multiplier = pma ? alpha : 1;
-
-	float color_r = this->getR() * slot->getR() * ma->getR() * multiplier;
-	float color_g = this->getG() * slot->getG() * ma->getG() * multiplier;
-	float color_b = this->getB() * slot->getB() * ma->getB() * multiplier;
-	float color_a = alpha;
-
-	auto uvs = ma->getUVs();
-	for (int i = 0, u = 0, v = 2; i < numVertices; i++)
-	{
-		vertices[v++] = color_r;
-		vertices[v++] = color_g;
-		vertices[v++] = color_b;
-		vertices[v++] = color_a;
-		vertices[v++] = uvs[u++];
-		vertices[v++] = uvs[u++];
-		v += 2;
-	}
-}
 CustomSkeleton::~CustomSkeleton()
 {
 	for (auto s : anims) delete s;
 	for (auto s : skins) delete s;
 	for (auto ro : RenderObjects) delete ro;
-}
-void CustomSkeleton::ComputeRegionVertices(Slot* slot, RegionAttachment* ra, Vector<float>& v, bool pma)
-{
-	ra->computeWorldVertices(*slot, v, 0, 2 + 2 + 4);//改
-	float* vertices = v.buffer();
-	//计算颜色
-	auto alpha = this->getA() * slot->getA() * ra->getA();
-	float multiplier = pma ? alpha : 1;
-
-	float color_r = this->getR() * slot->getR() * ra->getR() * multiplier;
-	float color_g = this->getG() * slot->getG() * ra->getG() * multiplier;
-	float color_b = this->getB() * slot->getB() * ra->getB() * multiplier;
-	float color_a = alpha;
-	float* uvs = ra->getUVsPtr();
-	vertices[2] = color_r;
-	vertices[3] = color_g;
-	vertices[4] = color_b;
-	vertices[5] = color_a;
-	vertices[6] = uvs[0];
-	vertices[7] = uvs[1];
-
-	vertices[10] = color_r;
-	vertices[11] = color_g;
-	vertices[12] = color_b;
-	vertices[13] = color_a;
-	vertices[14] = uvs[2];
-	vertices[15] = uvs[3];
-
-	vertices[18] = color_r;
-	vertices[19] = color_g;
-	vertices[20] = color_b;
-	vertices[21] = color_a;
-	vertices[22] = uvs[4];
-	vertices[23] = uvs[5];
-
-	vertices[26] = color_r;
-	vertices[27] = color_g;
-	vertices[28] = color_b;
-	vertices[29] = color_a;
-	vertices[30] = uvs[6];
-	vertices[31] = uvs[7];
-	vertices = nullptr;
-	uvs = nullptr;
 }
 void CustomSkeleton::SetScale(float x = 1, float y = 1)
 {

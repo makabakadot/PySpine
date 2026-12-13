@@ -31,7 +31,7 @@
 | --- | --- | ---: | --- | --- |
 | `2.1` | `Spine210.pyd` | 521,216 | ✅ | ✅ |
 | `3.6` | `Spine360.pyd` | 390,144 | ✅ | ✅ |
-| `3.7` | `Spine370.pyd` | 507,904 | ✅ | ✅ |
+| `3.7` | `Spine370.pyd` | 507,392 | ✅ | ✅ |
 | `3.8` | `Spine380.pyd` | 548,352 | ✅ | ✅ |
 | `4.0` | `Spine400.pyd` | 591,872 | ✅ | ✅ |
 | `4.1` | `Spine410.pyd` | 605,184 | ✅ | ✅ |
@@ -73,7 +73,22 @@ G:\VB\Tools\ArchiverDev\render\spine\
 - 8 个 pyd 均重新编译；`blendRanges` 全部暴露。
 - 编译中间文件在 `_Delete\Spine_build_x64_20261213`，不进入发布包。
 
-## 待清理
+## 清理完成
 
-`ComputeMeshVertices()` / `ComputeRegionVertices()` / `AppendBlendRanges()` 以及 `GetRenderOrder()`
-在部分版本中仍作为未使用的旧函数保留；不影响编译和 Python API，后续可统一删除。
+以下旧函数已从 `CustomSkeleton.cpp/.h` 删除（8 个版本）：
+
+- `ComputeMeshVertices()`
+- `ComputeRegionVertices()`
+- `GetRenderOrder()`
+- 临时辅助 `AppendBlendRanges()`
+
+`CustomSkeleton` 现在只保留 Python API 实际使用的：
+
+```text
+UpdateWorldTransform / SetToSetupPose / SetSlotsToSetupPose / SetSkin / Update / SetScale
+GetAnimationNames / GetSkinNames
+OriginalBuffer (getGLBuffer) / RangeBuffer (getInitBuffer)
+```
+
+8 个 pyd 已重新编译并通过 `import` + `blendRanges` 检查。
+

@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include <spine/Skeleton.h>
 #include <spine/SkeletonData.h>
 #include <vector>
@@ -33,7 +33,6 @@ public:
 
 	void Update(float delta);
 
-	std::vector<RenderObject*>& GetRenderOrder(bool pma);
 
 	std::vector<std::string*>& GetAnimationNames();
 
@@ -41,13 +40,9 @@ public:
 
 	void SetScale(float x, float y);
 
-	//std::vector<RenderObject*>& GetRenderOrder_Mapping_OpenGL(float x, float y,bool pma);
 
-	//std::vector<RenderObject*>& GetRenderOrder_MappingALL_OpenGL(int w, int h,float x, float y,bool pma);
 
-	//std::vector<RenderObject*>& GetRenderOrderMatrix(int w, int h,bool pma);
 
-	//std::vector<RenderObject*>& GetRenderOrderOriginal(bool pma);
 
 	//GLArray* UpdataBuffer(int w, int h, float x, float y, bool pma);
 
@@ -62,9 +57,7 @@ public:
 	~CustomSkeleton();
 	
 private:
-	void ComputeRegionVertices(Slot* slot, RegionAttachment* ra, Vector<float>& v, bool pma = false);//pma=false
 
-	void ComputeMeshVertices(Slot* slot, MeshAttachment* ma, Vector<float>& v, bool pma = false);//pma=false
 
 	std::vector<std::string*> anims;
 
