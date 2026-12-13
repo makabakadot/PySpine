@@ -1,8 +1,11 @@
-# Spine —— 8 个版本的 Runtimes + 绑定
+# PySpine —— 8 个 Spine 版本的 Python 绑定
 
-每个版本一个目录、一份 SDK、一个绑定工程、一个解决方案（`<ver>.sln` + `.slnx`）。
+本仓库只包含**绑定源码**，不包含官方 Spine SDK。编译时需把对应官方 SDK 放到
+`Tools\Lib\Spine\<ver>\sdk\`（或改 `.vcxproj` 的 `$(LibRoot)`）；官方 SDK 代码没有上传。
 
-| 目录 | SDK 源码 | 绑定工程 | 解决方案 | 产物 |
+每个版本一个目录、一个绑定工程、一个解决方案（`<ver>.sln` + `.slnx`）。
+
+| 目录 | SDK 源码（外部，不随仓库上传） | 绑定工程 | 解决方案 | 产物 |
 | --- | --- | --- | --- | --- |
 | `2.1/` | `sdk/spine-cpp/` | `Spine210/Spine210/` | `2.1.sln` | `Spine210.pyd` |
 | `3.6/` | `sdk/spine-c/` | `Spine360Binding/Spine360Binding/`（+ 共享源码 `Original/`） | `3.6.sln` | `Spine360.pyd` |
@@ -21,7 +24,7 @@
 - **8 个版本的绑定源码都已暴露 `GLArray.blendRanges`**：
   - `GLArray.h` 增加 `std::vector<int> blendRanges`；
   - `AssemblyBinding.cpp` 为 `GLArray` / `GLArraySetUp` 增加 `def_readonly("blendRanges")`；
-  - `CustomSkeleton.cpp` 增加 `AppendBlendRanges()`，按 slot 的 blend mode 填充；
+  - `CustomSkeleton.cpp` 改为单遍 `BuildMeshData`，在构建 VBO/IBO 时直接填 `blendRanges`；
   - 补 `#include <spine/SlotData.h>`，保留 UTF-8 BOM（MSVC 才能正确识别中文注释）。
 - 8 个 pyd 已用 MSBuild `Release|x64` 重编译，均验证 `import` 成功且 `hasattr(GLArray, "blendRanges") == True`。
 - `SpineOperator._SPINE_MODULES` 补 `4.3 -> Spine430`。
