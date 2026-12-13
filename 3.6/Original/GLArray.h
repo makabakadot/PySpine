@@ -23,7 +23,7 @@ public:
 	void IndexName(std::string* name, int* index);
 	iboBuffer* getIBO();
 	std::vector<std::string*> Names;
-	// (ibo start, ibo count, blend mode) triples, filled by AppendBlendRanges
+	// (ibo start, ibo count, blend mode) triples, filled by BuildMeshData
 	std::vector<int> blendRanges;
 	~GLArray();
 };
@@ -41,3 +41,4 @@ public:
 	float GetYsize();
 
 };
+
