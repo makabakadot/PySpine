@@ -1,11 +1,11 @@
-# CustomSkeleton::RangeBuffer Mesh 循环越界读取 Bug 记录
+﻿# CustomSkeleton::RangeBuffer Mesh 循环越界读取 Bug 记录
 
 状态：**已修复**（2026-08-29）
 文件：`CustomSkeleton.cpp` → `CustomSkeleton::RangeBuffer()`（即 `getInitBuffer` 路径）
 影响：离线批量渲染 Spine 时**间歇性访问冲突（0xC0000005）**，且可能随机崩在任意模型；
 同时导致模型包围盒（minX/maxX/minY/maxY）计算错误。
 
-> 2026-12-13：源码未改；本次按当前源码重新编译 `Spine380.pyd`（544,768 B），
+> 2026-12-13：源码未改；本次按当前源码重新编译 `Spine380.pyd`（548,352 B），
 > 并检查其余 7 个版本，未发现 `VboPtr[index * 9]` 与 `VboPtr += 9` 共存的同类写法。
 
 ---
@@ -153,3 +153,4 @@ GBK 代码页解析时把注释末尾字节误当双字节前导符、吞掉换�
 - 其余 Spine 绑定工程（Spine210/360/370/400/410/420/430 等）未发现
   `VboPtr[index * 9]` 与 `VboPtr += 9` 共存的同类模式。
 - 若后续修改顶点布局（9 float/顶点），Region 与 Mesh 两条路径需保持边界一致。
+
